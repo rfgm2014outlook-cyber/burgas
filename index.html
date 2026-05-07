@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>CRACKS BURGUER</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+
+  <nav class="navbar">
+
+    <h1>🍔 CRACKS BURGUER</h1>
+
+    <!-- MENU MOBILE -->
+
+    <div class="menu-toggle" onclick="toggleMenu()">
+      ☰
+    </div>
+
+    <!-- LINKS -->
+
+    <ul class="nav-links">
+
+      <li>
+        <a href="#">Inicio</a>
+      </li>
+
+      <li>
+        <a href="#">Menú</a>
+      </li>
+
+      <li>
+        <a href="#">Promos</a>
+      </li>
+
+      <li>
+        <a href="#">Contacto</a>
+      </li>
+
+    </ul>
+
+    <!-- CARRITO -->
+
+    <div class="cart" onclick="toggleCart()">
+      🛒 <span id="contador">0</span>
+    </div>
+
+  </nav>
+
+  <!-- HERO -->
+
+  <section class="hero">
+
+    <div class="hero-text">
+
+      <h2>
+        LAS MEJORES<br>
+        HAMBURGUESAS 🔥
+      </h2>
+
+      <p>
+        Sabor gamer, carne brutal y combos legendarios.
+      </p>
+
+      <button>
+        Pedir Ahora
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- MENU PRODUCTOS -->
+
+  <section class="menu">
+
+    <!-- PRODUCTO 1 -->
+
+    <div class="card">
+
+      <img
+        src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=1000"
+        alt=""
+      >
+
+      <h3>Hamburguesa Clásica</h3>
+
+      <p>
+        Carne + queso + papas
+      </p>
+
+      <span>
+        Bs. 25
+      </span>
+
+      <button onclick="agregarCarrito('Hamburguesa Clásica',25)">
+        Agregar
+      </button>
+
+    </div>
+
+    <!-- PRODUCTO 2 -->
+
+    <div class="card">
+
+      <img
+        src="https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=1000"
+        alt=""
+      >
+
+      <h3>Doble Crack</h3>
+
+      <p>
+        Doble carne y cheddar
+      </p>
+
+      <span>
+        Bs. 35
+      </span>
+
+      <button onclick="agregarCarrito('Doble Crack',35)">
+        Agregar
+      </button>
+
+    </div>
+
+    <!-- PRODUCTO 3 -->
+
+    <div class="card">
+
+      <img
+        src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?q=80&w=1000"
+        alt=""
+      >
+
+      <h3>Combo Gamer</h3>
+
+      <p>
+        Hamburguesa + papas + soda
+      </p>
+
+      <span>
+        Bs. 45
+      </span>
+
+      <button onclick="agregarCarrito('Combo Gamer',45)">
+        Agregar
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- PANEL DEL CARRITO -->
+
+  <div class="cart-panel" id="cartPanel">
+
+    <!-- CERRAR -->
+
+    <span class="close-cart" onclick="toggleCart()">
+      ✖
+    </span>
+
+    <h2>
+      Tu Pedido 🍔
+    </h2>
+
+    <p class="cart-text">
+      Revisa tu pedido antes de finalizar 🚀
+    </p>
+
+    <!-- LISTA PRODUCTOS -->
+
+    <div id="listaCarrito"></div>
+
+    <!-- TOTAL -->
+
+    <h3 id="total">
+      Total: Bs. 0
+    </h3>
+
+    <!-- FINALIZAR -->
+
+    <button
+      class="pedido-btn"
+      onclick="enviarWhatsApp()"
+    >
+      Finalizar Pedido 🚀
+    </button>
+
+  </div>
+
+  <!-- BOTON WHATSAPP -->
+
+  <a
+    href="https://wa.me/59169056505"
+    class="whatsapp"
+  >
+    💬
+  </a>
+
+  <!-- SCRIPT -->
+
+  <script src="script.js"></script>
+
+</body>
+</html>
